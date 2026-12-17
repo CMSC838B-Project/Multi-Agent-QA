@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BACKBONE::mixtral_8x7b::AGENT::raw",
+    "role": "raw",
+    "top_k": 30,
+    "prompt": "Given a question, a news context, and retrieved documents, answer the question. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::mixtral_8x7b"
+  },
+  {
+    "id": "BACKBONE::mixtral_8x7b::AGENT::cot",
+    "role": "cot",
+    "top_k": 40,
+    "prompt": "You are a multi-hop reasoning expert and an expert QA agent. Given a question, and the context, think step-by-step. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::mixtral_8x7b"
+  },
+  {
+    "id": "BACKBONE::llama3_8b_lite::AGENT::raw",
+    "role": "raw",
+    "top_k": 30,
+    "prompt": "Given a question, a news context, and retrieved documents, answer the question. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::llama3_8b_lite"
+  },
+  {
+    "id": "BACKBONE::llama3_8b_lite::AGENT::cot",
+    "role": "cot",
+    "top_k": 40,
+    "prompt": "You are a multi-hop reasoning expert and an expert QA agent. Given a question, and the context, think step-by-step. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::llama3_8b_lite"
+  },
+  {
+    "id": "BACKBONE::gpt_oss_20b::AGENT::raw",
+    "role": "raw",
+    "top_k": 30,
+    "prompt": "Given a question, a news context, and retrieved documents, answer the question. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::gpt_oss_20b"
+  },
+  {
+    "id": "BACKBONE::gpt_oss_20b::AGENT::cot",
+    "role": "cot",
+    "top_k": 40,
+    "prompt": "You are a multi-hop reasoning expert and an expert QA agent. Given a question, and the context, think step-by-step. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::gpt_oss_20b"
+  },
+  {
+    "id": "BACKBONE::qwen2p5_7b_turbo::AGENT::raw",
+    "role": "raw",
+    "top_k": 30,
+    "prompt": "Given a question, a news context, and retrieved documents, answer the question. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::qwen2p5_7b_turbo"
+  },
+  {
+    "id": "BACKBONE::qwen2p5_7b_turbo::AGENT::cot",
+    "role": "cot",
+    "top_k": 40,
+    "prompt": "You are a multi-hop reasoning expert and an expert QA agent. Given a question, and the context, think step-by-step. Compress your answer into the SHORTEST exact entity only, and then return this answer. The returned answer must be one JSON object {\"answer\": \"<short factual answer>\"}.",
+    "backbone_id": "BACKBONE::qwen2p5_7b_turbo"
+  }
+]

@@ -1,0 +1,12 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+data/*
+!data/.gitkeep
+
+agentrouter_train/__pycache__
+graph_build/__pycache__
+
+runs/*
+!runs/**/agent_answers_cache.jsonl
