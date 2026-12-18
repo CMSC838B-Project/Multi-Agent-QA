@@ -77,7 +77,7 @@ Figure 4: Box plot comparing the token usage distribution of agents of different
 The impact of $\lambda$ on F1 score and token usage can be seen in figure 5. Going from $\lambda = 0.0$ to $\lambda = 0.1$ cuts the token usage by around 9% while reducing F1 score by less than 2%. Meanwhile, going from $\lambda = 0.0$ to $\lambda = 0.15$ cuts the token usage by significantly more (around 22%) however it reduces the F1 score by around 8%. Beyond that the F1 score drops rapidly.  
 
 <img src="figures/lambda_tradeoff.png" width="800"> 
-Figure 5: Scatter plot comparing token usage versus F1 scores of trained routers across different values of $\lambda$.
+Figure 5: Scatter plot comparing token usage versus F1 scores of trained routers across different values of λ.
 
 
 ### Conclusion
