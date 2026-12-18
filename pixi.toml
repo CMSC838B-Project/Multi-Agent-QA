@@ -2,7 +2,7 @@
 channels = ["conda-forge"]
 name = "Exploration"
 platforms = [
-  { platform = "linux-64", cuda = "13.2" },
+  { subdir = "linux-64", cuda = "13.0" },
 ]
 version = "0.1.0"
 
