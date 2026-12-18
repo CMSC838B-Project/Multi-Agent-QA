@@ -51,13 +51,13 @@ To update the objective function, first the cost needed to be tracked. The token
 With that complete, the `token_cost` of agent `a` for query `q` is defined as the following:
 
 $$
-\text{token_cost}(a, q) = \frac{t(a, q) - \min_{b \in A} t(b, q)}{\max_{b \in A} t(b, q) - \min_{b \in A} t(b, q)}
+\text{token\\_cost}(a, q) = \frac{t(a, q) - \min_{b \in A} t(b, q)}{\max_{b \in A} t(b, q) - \min_{b \in A} t(b, q)}
 $$
 
 Where `t(a,q)` is the total token usage of agent `a` for query `q` and `A` is the set of all agents. The `token_cost` is min-max normalized in order to remove bias from question and prompt lengths. This also results in the `token_cost` being between 0 and 1. The complete score is then defined as:
 
 $$
-s(a, q) = \text{F1}(a, q) - \lambda \ \text{token_cost}(a, q)
+s(a, q) = \text{F1}(a, q) - \lambda \ \text{token\\_cost}(a, q)
 $$
 
 Where $\lambda$ is a hyper-parameter between 0 and 1 that represents how much the token cost should be weighed. Here $\lambda = 0$ results in not training for the token cost at all where as $\lambda = 1$ results in prioritizing token cheapness as much as possible.
